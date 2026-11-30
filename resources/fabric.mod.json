@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "max02styles",
+  "version": "1.0.0+1.21.11",
+  "name": "02Max Styles",
+  "description": "Texturen-Styles fuer Crystals, Anchor, Items, Ruestung, Glint, Inventar und mehr in einem Menue. Copyright (c) 2026 02Max - Alle Rechte vorbehalten. Kopieren, Veraendern oder Weitergeben NIEMALS ohne schriftliche Erlaubnis von 02Max. Kopieren ist unter keinen Umstaenden erlaubt. All rights reserved – copying or stealing this mod is strictly prohibited.",
+  "authors": [
+    "02Max"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "mixins": [
+    "max02styles.mixins.json"
+  ],
+  "entrypoints": {
+    "client": [
+      "net.max02.styles.Max02StylesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "skyboxify": "*"
+  }
+}
